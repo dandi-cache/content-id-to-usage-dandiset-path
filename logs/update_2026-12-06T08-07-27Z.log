@@ -1,0 +1,19 @@
+2026-12-06T08:07:27Z INFO Logging to /tmp/logs/update_2026-12-06T08-07-27Z.log.
+2026-12-06T08:07:27Z INFO Update content-id-to-usage-dandiset-path (base directory /tmp).
+2026-12-06T08:07:32Z INFO 731817 content IDs are already unique; 38391 need a heuristic.
+2026-12-06T08:07:37Z INFO Fetching creation times for 2 dandisets from S3.
+2026-12-06T08:07:38Z INFO Resolved 2 dandiset creation times.
+2026-12-06T08:07:39Z INFO Processing 10 items (770208 already recorded).
+2026-12-06T08:07:44Z INFO [1/10] 045831cd-ccd4-4b7e-84f4-9981ad4f4949: attributed to 001697; 5.0 s; peak memory 1268 MiB.
+2026-12-06T08:07:44Z INFO [2/10] 13b15d5c-cce7-45cf-8491-e8fc3721e88e: attributed to 001697; 0.0 s; peak memory 1268 MiB.
+2026-12-06T08:08:13Z INFO [3/10] 57dfe0f6-8e34-4225-a438-65c0ac8b1832: attributed to 001697; 28.7 s; peak memory 1268 MiB.
+2026-12-06T08:08:18Z INFO [4/10] 8500acfe-641d-4f99-9a87-e8bd887be19c: attributed to 001697; 5.6 s; peak memory 1268 MiB.
+2026-12-06T08:08:18Z INFO [5/10] 9c5e43d0-1a75-483d-a370-ca8faf55e9a8: attributed to 001697; 0.0 s; peak memory 1268 MiB.
+2026-12-06T08:08:33Z INFO [6/10] c46361fd-7eac-4091-ac8d-03a840917f41: attributed to 001697; 15.1 s; peak memory 1268 MiB.
+2026-12-06T08:08:48Z INFO [7/10] ce6dfe5f-deb8-4055-a6db-3b7e4986eff1: attributed to 001697; 15.0 s; peak memory 1268 MiB.
+2026-12-06T08:08:50Z INFO [8/10] d14a3c32-2d8f-4969-9be1-4b2509c609a1: attributed to 001697; 2.1 s; peak memory 1268 MiB.
+2026-12-06T08:08:55Z INFO [9/10] dd45f878-4f41-4aa3-882c-e29b20890ef4: attributed to 001697; 4.6 s; peak memory 1268 MiB.
+2026-12-06T08:08:55Z INFO [10/10] e7837e5c-9d45-4a1d-a575-7d8b34ef1f8b: attributed to 001697; 0.0 s; peak memory 1268 MiB.
+2026-12-06T08:09:01Z INFO Wrote 770208 records to /tmp/derivatives/content_id_to_usage_dandiset_path.zarr (10 new, 0 failed) in 1.3 min (peak memory 1423 MiB).
+2026-12-06T08:09:01Z INFO Batch summary: considered=10 new=10 failed=0 left=0 stopped=none
+2026-12-06T08:09:01Z INFO Resolved 10 ambiguous content IDs; 38391 of 38391 are now current, leaving 0 for later runs.
