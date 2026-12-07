@@ -30,4 +30,11 @@ COPY envs/pyproject.toml /tmp/build/pyproject.toml
 RUN pip install /tmp/build \
     && rm -rf /tmp/build
 
+# `code/update.py` passes `content_id` to `AssetResolver.created`, which 0.3.16 added along with
+# looking a path up in every version of a Dandiset. Against an older base that call is a
+# `TypeError` per item, and the update skips failed items, so a run would succeed having resolved
+# nothing. `:latest` is not pinned, so this is the place to refuse an older one.
+RUN python -c "import dandi_cache_utils, sys; version = dandi_cache_utils.__version__; \
+sys.exit(f'dandi-cache-utils {version} is older than 0.3.16.' if tuple(map(int, version.split('.')[:3])) < (0, 3, 16) else 0)"
+
 CMD ["python", "--version"]
