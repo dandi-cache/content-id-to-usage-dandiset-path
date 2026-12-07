@@ -80,8 +80,12 @@ def resolution_key(dandisets: dict, /) -> str:
     return hashlib.sha256(canonical.encode(encoding="utf-8")).hexdigest()[:16]
 
 
-def earliest_path(resolver, dandiset_id: str, paths: list[str], /, *, failures, step: str) -> str:
+def earliest_path(resolver, dandiset_id: str, paths: list[str], /, *, content_id: str, failures, step: str) -> str:
     """The path whose asset was created first, falling back to the first path.
+
+    Each path is placed in time by the asset that holds `content_id` there, in whichever version of
+    the Dandiset has it. One path can hold different content in different versions, and the
+    creation time of some other content at that path says nothing about this one.
 
     Every failure to place an asset in time is recorded rather than raised: one unresolvable asset
     should not lose the whole content ID, and the fallback is the same one the cache has always
@@ -101,9 +105,12 @@ def earliest_path(resolver, dandiset_id: str, paths: list[str], /, *, failures, 
     chosen, earliest = paths[0], None
     for path in paths:
         try:
-            created = resolver.created(dandiset_id, path)
+            created = resolver.created(dandiset_id, path, content_id=content_id)
         except dandi.exceptions.NotFoundError:
-            failures.append(f"Asset not found: dandiset_id={dandiset_id!r}, path={path!r}, processing_step={step!r}")
+            failures.append(
+                f"Asset not found: dandiset_id={dandiset_id!r}, path={path!r}, content_id={content_id!r}, "
+                f"processing_step={step!r}"
+            )
             continue
         if created is not None and (earliest is None or created < earliest):
             chosen, earliest = path, created
@@ -192,7 +199,9 @@ def main() -> None:
         step = "dandiset came first" if len(dandisets) > 1 else "asset came first"
 
         item.stage = "placing the asset in time"
-        path = earliest_path(resolver, first, available[first], failures=resolution_failures, step=step)
+        path = earliest_path(
+            resolver, first, available[first], content_id=content_id, failures=resolution_failures, step=step
+        )
 
         resolved_from[content_id] = resolution_key(dandisets)
         return {first: path}
