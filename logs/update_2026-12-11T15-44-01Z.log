@@ -1,0 +1,20 @@
+2026-12-11T15:44:01Z INFO Logging to /tmp/logs/update_2026-12-11T15-44-01Z.log.
+2026-12-11T15:44:01Z INFO Update content-id-to-usage-dandiset-path (base directory /tmp).
+2026-12-11T15:44:05Z INFO 738727 content IDs are already unique; 38559 need a heuristic.
+2026-12-11T15:44:08Z INFO Fetching creation times for 3 dandisets from S3.
+2026-12-11T15:44:09Z INFO Resolved 3 dandiset creation times.
+2026-12-11T15:44:09Z INFO Processing 11 items (777285 already recorded).
+2026-12-11T15:44:14Z INFO [1/11] 0732df4a-a9fe-40c0-bb9a-2ba864dd03ba: attributed to 001697; 4.6 s; peak memory 1279 MiB.
+2026-12-11T15:44:16Z INFO [2/11] 0fcfd16f-6fdc-4f25-932c-7e7c13c4e4a5: attributed to 001697; 1.9 s; peak memory 1279 MiB.
+2026-12-11T15:44:18Z INFO [3/11] 4d0c7073-f12a-43b0-b90f-bb4fdc57476e: attributed to 001697; 1.9 s; peak memory 1279 MiB.
+2026-12-11T15:44:59Z INFO [4/11] 57dfe0f6-8e34-4225-a438-65c0ac8b1832: attributed to 001697; 40.8 s; peak memory 1279 MiB.
+2026-12-11T15:44:59Z INFO [5/11] 73105227-ee7c-4bbd-b3d5-d1843ce6e7bb: attributed to 001707; 0.2 s; peak memory 1279 MiB.
+2026-12-11T15:45:00Z INFO [6/11] 8a10aa69-f1b9-4ae5-a87d-0eff96802177: attributed to 001697; 0.7 s; peak memory 1279 MiB.
+2026-12-11T15:45:00Z INFO [7/11] 8e458352-9117-4132-a7cb-9b702c309117: attributed to 001697; 0.8 s; peak memory 1279 MiB.
+2026-12-11T15:45:01Z INFO [8/11] 8f87fc8c-788a-4d00-9bfe-7ee8116a8ec6: attributed to 001697; 0.6 s; peak memory 1279 MiB.
+2026-12-11T15:45:06Z INFO [9/11] cff95610-8e69-4e58-b03d-78799c590f38: attributed to 001697; 4.6 s; peak memory 1279 MiB.
+2026-12-11T15:45:10Z INFO [10/11] d14a3c32-2d8f-4969-9be1-4b2509c609a1: attributed to 001697; 4.5 s; peak memory 1279 MiB.
+2026-12-11T15:45:11Z INFO [11/11] fff3a807-709f-4422-9297-1b9cbe246496: attributed to 001697; 0.6 s; peak memory 1279 MiB.
+2026-12-11T15:45:15Z INFO Wrote 777286 records to /tmp/derivatives/content_id_to_usage_dandiset_path.zarr (11 new, 0 failed) in 1.0 min (peak memory 1433 MiB).
+2026-12-11T15:45:15Z INFO Batch summary: considered=11 new=11 failed=0 left=0 stopped=none
+2026-12-11T15:45:15Z INFO Resolved 11 ambiguous content IDs; 38559 of 38559 are now current, leaving 0 for later runs.
