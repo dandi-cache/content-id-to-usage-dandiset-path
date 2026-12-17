@@ -1,0 +1,13 @@
+2026-12-17T22:28:40Z INFO Logging to /tmp/logs/update_2026-12-17T22-28-40Z.log.
+2026-12-17T22:28:40Z INFO Update content-id-to-usage-dandiset-path (base directory /tmp).
+2026-12-17T22:28:46Z INFO 785894 content IDs are already unique; 41608 need a heuristic.
+2026-12-17T22:28:51Z INFO Fetching creation times for 2 dandisets from S3.
+2026-12-17T22:28:51Z INFO Resolved 2 dandiset creation times.
+2026-12-17T22:28:52Z INFO Processing 4 items (827499 already recorded).
+2026-12-17T22:28:52Z INFO [1/4] 2bc48a3f-bfc4-431e-b6a3-b6f82f7efd96: attributed to 001697; 0.2 s; peak memory 1344 MiB.
+2026-12-17T22:28:52Z INFO [2/4] 7cb84b40-7b0f-46ae-9411-d1175fc2e3f4: attributed to 002179; 0.3 s; peak memory 1344 MiB.
+2026-12-17T22:28:52Z INFO [3/4] d947c59b-6af4-4726-8c6b-bcd6dde5b318: attributed to 002179; 0.2 s; peak memory 1344 MiB.
+2026-12-17T22:28:53Z INFO [4/4] fc3bf1db-9da5-4b1f-9449-95b287a3775c: attributed to 002179; 0.2 s; peak memory 1344 MiB.
+2026-12-17T22:28:58Z INFO Wrote 827502 records to /tmp/derivatives/content_id_to_usage_dandiset_path.zarr (4 new, 0 failed) in 0.0 min (peak memory 1502 MiB).
+2026-12-17T22:28:58Z INFO Batch summary: considered=4 new=4 failed=0 left=0 stopped=none
+2026-12-17T22:28:58Z INFO Resolved 4 ambiguous content IDs; 41608 of 41608 are now current, leaving 0 for later runs.
