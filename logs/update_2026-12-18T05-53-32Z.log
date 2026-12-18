@@ -1,0 +1,63 @@
+2026-12-18T05:53:32Z INFO Logging to /tmp/logs/update_2026-12-18T05-53-32Z.log.
+2026-12-18T05:53:32Z INFO Update content-id-to-usage-dandiset-path (base directory /tmp).
+2026-12-18T05:53:36Z INFO 791257 content IDs are already unique; 41639 need a heuristic.
+2026-12-18T05:53:40Z INFO Fetching creation times for 1 dandisets from S3.
+2026-12-18T05:53:40Z INFO Resolved 1 dandiset creation times.
+2026-12-18T05:53:41Z INFO Processing 53 items (832896 already recorded).
+2026-12-18T05:53:43Z INFO [1/53] 01f1683d-4c0e-4137-93c3-456ec6e967a8: attributed to 001412; 2.3 s; peak memory 1356 MiB.
+2026-12-18T05:53:44Z INFO [2/53] 0b43a870-ee19-46f5-bcdd-2b98322e5355: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:45Z INFO [3/53] 11a0585a-b850-46bb-8be5-fb7073d3db62: attributed to 001412; 1.4 s; peak memory 1356 MiB.
+2026-12-18T05:53:46Z INFO [4/53] 1312b80e-2998-4f05-91cb-d95e6a1ac980: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:47Z INFO [5/53] 16fd3794-c4ec-4ac5-97c5-7399fa6ce3ef: attributed to 001412; 0.8 s; peak memory 1356 MiB.
+2026-12-18T05:53:47Z INFO [6/53] 1c8bbf39-a851-43a6-8043-3c49e22f32e8: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:49Z INFO [7/53] 1f272ab9-a9d4-4f3f-8b00-90901bfdfe79: attributed to 001412; 1.4 s; peak memory 1356 MiB.
+2026-12-18T05:53:50Z INFO [8/53] 21cd426e-2d58-4edb-a0d1-9e733e1e8e95: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:53:51Z INFO [9/53] 251344f2-d37d-466c-93a7-e283dc855072: attributed to 001412; 1.4 s; peak memory 1356 MiB.
+2026-12-18T05:53:52Z INFO [10/53] 3061327a-51da-4941-af5c-6645c72597c8: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:53Z INFO [11/53] 3a2574f2-6fb1-45ed-9990-0e8129ecf8e5: attributed to 001412; 0.8 s; peak memory 1356 MiB.
+2026-12-18T05:53:54Z INFO [12/53] 3a9baeda-391c-422e-ae86-e5a1e6fcd034: attributed to 001412; 0.8 s; peak memory 1356 MiB.
+2026-12-18T05:53:55Z INFO [13/53] 3aadde93-f6bc-4ac6-aacb-bb196b406343: attributed to 001412; 1.5 s; peak memory 1356 MiB.
+2026-12-18T05:53:56Z INFO [14/53] 3f961ff1-2662-4315-aba5-5399b8aef670: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:57Z INFO [15/53] 41fc7f5b-54c6-4e60-8d05-4526dabfd607: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:57Z INFO [16/53] 459ba9ef-59c4-4ce4-afc9-fbc109a5a572: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:58Z INFO [17/53] 48e4633f-3a5a-4be6-b174-850937e8c2c2: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:53:59Z INFO [18/53] 64d202a0-a990-4d3d-8421-a9e99a084b4c: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:00Z INFO [19/53] 68a6402f-8d8a-4da9-ba0f-e92dd097fbb9: attributed to 001412; 1.4 s; peak memory 1356 MiB.
+2026-12-18T05:54:01Z INFO [20/53] 6c344678-2478-4154-b843-90cd989da23a: attributed to 001412; 0.8 s; peak memory 1356 MiB.
+2026-12-18T05:54:03Z INFO [21/53] 6e3e5ae2-8540-44a3-95b5-1adf40e9cd3e: attributed to 001412; 1.5 s; peak memory 1356 MiB.
+2026-12-18T05:54:04Z INFO [22/53] 6ef4abb8-8f22-456d-a2e9-37688d6edf78: attributed to 001412; 1.4 s; peak memory 1356 MiB.
+2026-12-18T05:54:05Z INFO [23/53] 7517b512-2f89-4909-83e9-b6a5c96693e9: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:05Z INFO [24/53] 760e7dc7-e714-4fad-8277-01248ae495bd: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:07Z INFO [25/53] 78001546-0471-40c8-989d-da66e3c8f300: attributed to 001412; 1.9 s; peak memory 1356 MiB.
+2026-12-18T05:54:08Z INFO [26/53] 7c441246-3202-488e-a194-0026bcdb8217: attributed to 001412; 0.8 s; peak memory 1356 MiB.
+2026-12-18T05:54:09Z INFO [27/53] 807910d1-e005-44d7-92e1-3ee0c74a1796: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:10Z INFO [28/53] 80bf5e85-bd19-4ac4-8184-7a2a2d355cdc: attributed to 001412; 1.4 s; peak memory 1356 MiB.
+2026-12-18T05:54:12Z INFO [29/53] 85932692-b22c-48e1-8b60-a2338784a353: attributed to 001412; 1.4 s; peak memory 1356 MiB.
+2026-12-18T05:54:13Z INFO [30/53] 8fa73dad-034b-4483-a6dd-c0c6165c488e: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:14Z INFO [31/53] 8fdbee30-6dba-4d21-8aef-3396b0ffa25c: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:15Z INFO [32/53] 97009a4a-8fba-436c-ad87-8504fd84c294: attributed to 001412; 1.5 s; peak memory 1356 MiB.
+2026-12-18T05:54:16Z INFO [33/53] 9ddf402e-f7db-4353-a1e4-048fcf0ad3e6: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:17Z INFO [34/53] aa61f564-e517-4554-8273-4a94406f9dcb: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:18Z INFO [35/53] affcf63f-daf8-44d8-a08c-3acd000f051c: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:19Z INFO [36/53] b0a619b6-80d7-4274-80a3-db9cd8c37153: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:19Z INFO [37/53] b5c6b57e-87f4-40e5-9cdd-e24edc12d2ec: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:21Z INFO [38/53] c08f94bd-3188-474b-bba4-2f0fe2332ea8: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:21Z INFO [39/53] c1fa78d1-da2f-46f3-87d4-0f14fd222483: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:22Z INFO [40/53] c787f850-6a78-40cd-8202-4d4e74169c29: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:23Z INFO [41/53] c9bac07a-d4ff-4d28-b185-94fcb8afae38: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:25Z INFO [42/53] ccc4e769-63bd-45a8-b3f2-d9d6905b0bd6: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:26Z INFO [43/53] cf39a1b9-3596-44e1-ad1b-a7bf8b6d6ace: attributed to 001412; 1.5 s; peak memory 1356 MiB.
+2026-12-18T05:54:27Z INFO [44/53] d939d8cb-632e-4494-b9f1-c4f438922085: attributed to 001412; 0.8 s; peak memory 1356 MiB.
+2026-12-18T05:54:28Z INFO [45/53] d96af542-4173-43c6-a310-4673690f6150: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:29Z INFO [46/53] e34166c2-40ba-4e72-bad6-e2ba99576fd4: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:30Z INFO [47/53] e770bd27-5331-479e-ac4c-7eb0892c6a23: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:31Z INFO [48/53] e919d272-6952-4b11-b9e0-852732313e97: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:32Z INFO [49/53] eed80751-622c-4fdc-8985-379572ddb5b5: attributed to 001412; 0.7 s; peak memory 1356 MiB.
+2026-12-18T05:54:33Z INFO [50/53] eeff53ea-6ae8-4979-ab01-fe1b3f236cc9: attributed to 001412; 1.3 s; peak memory 1356 MiB.
+2026-12-18T05:54:36Z INFO [50/53] eeff53ea-6ae8-4979-ab01-fe1b3f236cc9: checkpointed 832896 new records.
+2026-12-18T05:54:38Z INFO [51/53] efa26468-6c1c-4648-a59d-263c8d188e4b: attributed to 001412; 1.3 s; peak memory 1515 MiB.
+2026-12-18T05:54:38Z INFO [52/53] f87ceeec-02c7-4b80-8aeb-40b3de1b433a: attributed to 001412; 0.7 s; peak memory 1515 MiB.
+2026-12-18T05:54:40Z INFO [53/53] fc7374c6-63bc-403e-9af0-1a28742809cc: attributed to 001412; 1.3 s; peak memory 1515 MiB.
+2026-12-18T05:54:41Z INFO Wrote 832896 records to /tmp/derivatives/content_id_to_usage_dandiset_path.zarr (53 new, 0 failed) in 1.0 min (peak memory 1515 MiB).
+2026-12-18T05:54:41Z INFO Batch summary: considered=53 new=53 failed=0 left=0 stopped=none
+2026-12-18T05:54:41Z INFO Resolved 53 ambiguous content IDs; 41639 of 41639 are now current, leaving 0 for later runs.
