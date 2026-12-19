@@ -1,0 +1,7 @@
+2026-12-19T05:43:18Z INFO Logging to /tmp/logs/update_2026-12-19T05-43-18Z.log.
+2026-12-19T05:43:18Z INFO Update content-id-to-usage-dandiset-path (base directory /tmp).
+2026-12-19T05:43:23Z INFO 807770 content IDs are already unique; 42238 need a heuristic.
+2026-12-19T05:43:29Z INFO Processing 0 items (850008 already recorded).
+2026-12-19T05:43:35Z INFO Wrote 850008 records to /tmp/derivatives/content_id_to_usage_dandiset_path.zarr (0 new, 0 failed) in 0.0 min (peak memory 1524 MiB).
+2026-12-19T05:43:35Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-12-19T05:43:35Z INFO Resolved 0 ambiguous content IDs; 42238 of 42238 are now current, leaving 0 for later runs.
