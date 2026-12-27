@@ -1,0 +1,16 @@
+2026-12-27T22:39:34Z INFO Logging to /tmp/logs/update_2026-12-27T22-39-34Z.log.
+2026-12-27T22:39:34Z INFO Update content-id-to-usage-dandiset-path (base directory /tmp).
+2026-12-27T22:39:40Z INFO 850435 content IDs are already unique; 42860 need a heuristic.
+2026-12-27T22:39:44Z INFO Fetching creation times for 3 dandisets from S3.
+2026-12-27T22:39:45Z INFO Resolved 3 dandiset creation times.
+2026-12-27T22:39:45Z INFO Processing 7 items (893295 already recorded).
+2026-12-27T22:39:46Z INFO [1/7] 35d66c00-ec6f-4d48-a549-9e66aa30c8e9: attributed to 000876; 0.3 s; peak memory 1448 MiB.
+2026-12-27T22:39:48Z INFO [2/7] 3c7a43f6-537d-48d9-8f0a-1c5e7a52684b: attributed to 001697; 1.8 s; peak memory 1448 MiB.
+2026-12-27T22:39:48Z INFO [3/7] 710bf072-2866-48c1-81ef-f6e6a0ebae4a: attributed to 001697; 0.1 s; peak memory 1448 MiB.
+2026-12-27T22:39:48Z INFO [4/7] 7f26683a-3cfc-45ef-be32-a1c95845e315: attributed to 001697; 0.1 s; peak memory 1448 MiB.
+2026-12-27T22:39:49Z INFO [5/7] 7ff555a8-3ca0-4908-9ad2-df187d3f3efe: attributed to 001697; 1.4 s; peak memory 1448 MiB.
+2026-12-27T22:39:49Z INFO [6/7] a70bffb2-0546-4dba-b549-f0da30e01236: attributed to 001697; 0.1 s; peak memory 1448 MiB.
+2026-12-27T22:39:49Z INFO [7/7] b5ae477d-d69c-4bda-ac4f-ae104737955e: attributed to 001697; 0.1 s; peak memory 1448 MiB.
+2026-12-27T22:39:55Z INFO Wrote 893295 records to /tmp/derivatives/content_id_to_usage_dandiset_path.zarr (7 new, 0 failed) in 0.1 min (peak memory 1614 MiB).
+2026-12-27T22:39:55Z INFO Batch summary: considered=7 new=7 failed=0 left=0 stopped=none
+2026-12-27T22:39:55Z INFO Resolved 7 ambiguous content IDs; 42860 of 42860 are now current, leaving 0 for later runs.
