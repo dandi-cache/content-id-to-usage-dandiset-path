@@ -1,0 +1,21 @@
+2026-12-28T07:22:17Z INFO Logging to /tmp/logs/update_2026-12-28T07-22-17Z.log.
+2026-12-28T07:22:17Z INFO Update content-id-to-usage-dandiset-path (base directory /tmp).
+2026-12-28T07:22:21Z INFO 850525 content IDs are already unique; 42862 need a heuristic.
+2026-12-28T07:22:25Z INFO Fetching creation times for 3 dandisets from S3.
+2026-12-28T07:22:25Z INFO Resolved 3 dandiset creation times.
+2026-12-28T07:22:26Z INFO Processing 12 items (893387 already recorded).
+2026-12-28T07:22:27Z INFO [1/12] 02586cb2-bc1e-452a-bf60-40bdac56dae9: attributed to 001697; 0.4 s; peak memory 1448 MiB.
+2026-12-28T07:22:27Z INFO [2/12] 04b09857-6945-4430-81e0-4a125ff7533d: attributed to 001697; 0.2 s; peak memory 1448 MiB.
+2026-12-28T07:23:05Z INFO [3/12] 0fcfd16f-6fdc-4f25-932c-7e7c13c4e4a5: attributed to 001697; 38.4 s; peak memory 1448 MiB.
+2026-12-28T07:23:08Z INFO [4/12] 2b995f33-fe03-4e2e-9fe5-7b733f64febe: attributed to 001697; 3.0 s; peak memory 1448 MiB.
+2026-12-28T07:23:08Z INFO [5/12] 35d66c00-ec6f-4d48-a549-9e66aa30c8e9: attributed to 000876; 0.4 s; peak memory 1448 MiB.
+2026-12-28T07:23:10Z INFO [6/12] 3c7a43f6-537d-48d9-8f0a-1c5e7a52684b: attributed to 001697; 1.8 s; peak memory 1448 MiB.
+2026-12-28T07:23:46Z INFO [7/12] 4d0c7073-f12a-43b0-b90f-bb4fdc57476e: attributed to 001697; 35.7 s; peak memory 1448 MiB.
+2026-12-28T07:24:31Z INFO [8/12] 57dfe0f6-8e34-4225-a438-65c0ac8b1832: attributed to 001697; 45.1 s; peak memory 1448 MiB.
+2026-12-28T07:24:33Z INFO [9/12] 7ff555a8-3ca0-4908-9ad2-df187d3f3efe: attributed to 001697; 2.1 s; peak memory 1448 MiB.
+2026-12-28T07:24:45Z INFO [10/12] 8a10aa69-f1b9-4ae5-a87d-0eff96802177: attributed to 001697; 12.1 s; peak memory 1448 MiB.
+2026-12-28T07:24:59Z INFO [11/12] 8e458352-9117-4132-a7cb-9b702c309117: attributed to 001697; 13.5 s; peak memory 1448 MiB.
+2026-12-28T07:25:15Z INFO [12/12] fff3a807-709f-4422-9297-1b9cbe246496: attributed to 001697; 16.2 s; peak memory 1448 MiB.
+2026-12-28T07:25:19Z INFO Wrote 893387 records to /tmp/derivatives/content_id_to_usage_dandiset_path.zarr (12 new, 0 failed) in 2.8 min (peak memory 1614 MiB).
+2026-12-28T07:25:19Z INFO Batch summary: considered=12 new=12 failed=0 left=0 stopped=none
+2026-12-28T07:25:19Z INFO Resolved 12 ambiguous content IDs; 42862 of 42862 are now current, leaving 0 for later runs.
